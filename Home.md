@@ -8,6 +8,11 @@ These pages contain documentation from users, for users. Become part of the proj
 
 * [[Example applications]]
 
+## Architecture
+
+* [[Credential Storage]]
+* [[Discovery Caching]]
+
 
 ## TODO
 
