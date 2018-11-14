@@ -1,5 +1,14 @@
 Welcome to the WebService-GoogleAPI-Client wiki!
 
+These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
+
+## Getting Started
+
+## Example-Applications
+
+* [[Example applications]]
+
+
 ## TODO
 
 - [ ] Re-organise published content channels
